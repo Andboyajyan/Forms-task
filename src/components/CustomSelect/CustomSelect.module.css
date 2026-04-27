@@ -1,0 +1,31 @@
+.customSelect {
+  position: relative;
+  width: 40%;
+}
+
+.select {
+  width: 100%;
+  padding: 10px 36px 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  appearance: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: aliceblue;
+
+  background-color: #1ba2f072;
+}
+
+.placeholder {
+  color: aliceblue;
+}
+
+.arrow {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 12px;
+  color: #666;
+}

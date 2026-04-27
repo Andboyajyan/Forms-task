@@ -1,0 +1,14 @@
+.rangeInput {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #003b59;
+  padding: 10px;
+  gap: 8px;
+}
+
+.rangeInputField {
+  width: 85%;
+  border-radius: 8px;
+  background-color: #1ba2f072 !important;
+}

@@ -1,0 +1,21 @@
+.input {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #1ba2f072 !important;
+}
+
+.inputField::placeholder {
+  color: rgba(240, 248, 255, 0.454);
+}
+
+.error {
+  border: 1px solid red;
+}
